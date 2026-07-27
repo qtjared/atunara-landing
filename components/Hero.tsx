@@ -27,7 +27,7 @@ export function Hero() {
     transition: {
       duration: 6,
       repeat: Infinity,
-      ease: "easeInOut",
+      ease: "easeInOut" as const,
     },
   };
   const floatAnimReverse = {
@@ -35,7 +35,7 @@ export function Hero() {
     transition: {
       duration: 8,
       repeat: Infinity,
-      ease: "easeInOut",
+      ease: "easeInOut" as const,
     },
   };
 
