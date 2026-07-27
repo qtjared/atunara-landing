@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0B1F3A;
+  --foreground: #FDFBF7;
+  
+  /* Easings */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  /* Colors */
+  --color-navy: #0B1F3A;
+  --color-navy-light: #162C4C;
+  --color-navy-dark: #051020;
+  
+  --color-cream: #FDFBF7;
+  --color-gold: #D4AF37;
+  --color-gold-light: #F4C430;
+  --color-gold-muted: #B8972E;
+  
+  /* Fonts */
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
